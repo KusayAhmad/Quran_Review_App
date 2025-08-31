@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "phase": "MVP-Phase-1",
+  "date": "2025-08-31",
+  "env": [
+    "dev"
+  ],
+  "mobile": {
+    "flutter": "pending",
+    "i18n": [
+      "ar",
+      "en"
+    ],
+    "rtl": true
+  },
+  "backend": {
+    "firebase": true,
+    "firestore": true,
+    "functions": true
+  },
+  "progress": {
+    "stories_done": [],
+    "stories_pending": [
+      "A0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "coverage_unit": 0
+  },
+  
+  "standards": {
+    "explanations_language": "en",
+    "deps_policy": "latest-stable"
+  },
+  "risks": [],
+  "next_actions": [
+    "Read BACKLOG.md and start with A0"
+  ]
+}

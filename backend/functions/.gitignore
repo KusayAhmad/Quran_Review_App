@@ -1,0 +1,74 @@
+# ----- OS / Editors -----
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
+*.code-workspace
+
+# ----- Git -----
+.git-credentials
+*.orig
+
+# ----- Env / Secrets -----
+.env
+.env.*
+.secrets/
+*.key
+*.pem
+*.p12
+*.jks
+key.properties
+service-account.json
+
+# ----- Logs / Coverage -----
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+lcov.info
+
+# ----- Firebase -----
+.firebase/
+firebase-debug.log
+
+
+# ----- Node (functions / web-admin) -----
+node_modules/
+dist/
+build/
+lib/
+
+# ----- Flutter / Dart -----
+.build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock 
+.melos_tool/
+# Android
+android/.gradle/
+android/app/build/
+# iOS
+ios/Pods/
+ios/DerivedData/
+ios/.symlinks/
+# Flutter outputs
+**/Generated.xcconfig
+**/Flutter.podspec
+
+# ----- Web Admin (React/TS) -----
+app/web-admin/.next/
+app/web-admin/out/
+app/web-admin/.cache/
+
+# ----- Docs (only generated artifacts) -----
+docs/build/
+docs/.cache/
+
+# ----- Exports / Backups (runtime artifacts) -----
+exports/
+backups/
